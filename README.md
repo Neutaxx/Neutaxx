@@ -2,11 +2,11 @@
 
 <img src="en/neuta.webp" width="100%" alt="Juan David Neuta. Systems, web, apps and 3D.">
 
-I work solo and do the whole run: I learn how people work, design the tool, write the code, set up the database and leave it running.
+I do the whole run: I learn how people work, design the tool, write the code, set up the database and leave it running.
 
 <a href="https://neuta-khaki.vercel.app/en/"><img src="en/01.png" width="100%" alt="01. My portfolio. Step in."></a>
 <a href="https://corrientazodehoy.com"><img src="en/02.png" width="100%" alt="02. Corrientazo de Hoy: today's lunch menus near you, with prices."></a>
-<a href="https://neuta-khaki.vercel.app/en/"><img src="en/03.png" width="100%" alt="03. Custom system: 170 screens, 303 tables, one person."></a>
+<a href="https://neuta-khaki.vercel.app/en/"><img src="en/03.png" width="100%" alt="03. Custom system: 170 screens, 303 tables, built from scratch."></a>
 <a href="https://neuta-khaki.vercel.app/en/"><img src="en/04.png" width="100%" alt="04. 3D safety training: practice every step before the real job."></a>
 <a href="https://neuta-khaki.vercel.app/en/"><img src="en/05.png" width="100%" alt="05. Video and animation: characters and brand pieces, script to render."></a>
 <a href="https://neuta-khaki.vercel.app/en/"><img src="en/06.png" width="100%" alt="Skills. Code: React, React Native, TypeScript, Tailwind. Data: PostgreSQL, Supabase, access rules. Design: UX/UI, Figma, branding, mascots. 3D: Three.js, Blender, Remotion. Launch: deploys, SEO, docs, user training."></a>
